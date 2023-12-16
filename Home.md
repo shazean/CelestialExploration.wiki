@@ -7,7 +7,7 @@ This is not meant to be a hyper-realistic mod!  My goal was to keep the general 
 ### Dependencies
 * Geckolib 3
 
-It is recommended to play with JEI (Just Enough Items) and some kind of mini-map mod!
+It is recommended to play with [JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei) and some kind of mini-map mod!
 
 ## Features
 * 4 new dimensions, including space, the moon, Mars, and Venus!
