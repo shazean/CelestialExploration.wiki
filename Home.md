@@ -65,6 +65,39 @@ The planets are laid out in a fibonacci spiral around the sun, with the sun at a
 
 Yes!  You can use the stone bricks from each dimension to craft a portal.  This does mean you have to travel via shuttle to each planet first.
 
+
+# Space suits?
+
+Yes!  There are four space suits.  As of now, you can wear whatever armor you want to the other planets, but the space suits definitely come with their own abilities!
+There are four types of space suits.
+
+## Basic space suit
+This is the basic space suit.  It doesn’t have any special features, other than being a space suit, and is fairly equivalent to iron armor.
+
+> Recipe is available in JEI.
+
+## Thermal space suit
+This is the space suit for the low mass, thin atmosphere planets!  Wearing the thermal space suit boots will turn off the low gravity effects on the low mass planets like the moon and Mars.  The boots also can be used to walk on powdered snow.
+
+Wearing the complete thermal space suit will also give a small speed effect.
+
+Although not currently implemented, in the future, this suit will be useful against cold effects and other powdered-snow-like blocks.
+
+> Recipe is available in JEI.
+
+## Heavy duty space suit
+
+This is the space suit for high-mass, thick atmosphere planets!  The only such planet currently implemented is Venus.  This space suit is fire resistant and useful for surviving hot, fiery places.  The gold implemented in the chestpiece counts as gold armor to make you neutral with piglins.
+
+Wearing the complete suit gives the player a small jump boost.
+
+> Recipe is available in JEI.
+
+## Advanced space suit
+This is a nice middle ground space suit!  It does not have the fancy effects or niche uses of the thermal or heavy duty space suits, but it is a little more durable and can be considered a little more of a catch-all space suit. 
+
+> Recipe is available in JEI.
+
 # Future features
 
 * More planets!  Mercury will come next, and after that I’ll work on the planets in order from closest to furthest.  It is currently the plan to give unique dimensions to some of the larger of Jupiter’s and Saturn’s moons, but we’ll see.
