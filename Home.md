@@ -2,7 +2,6 @@ Welcome to the CelestialExploration wiki!
 
 ![CelestialExploration Banner](https://github.com/shazean/CelestialExploration/assets/34924976/e1a33dae-6372-4e08-ae75-6ce59ed0c50d)
 
-
 This is not meant to be a hyper-realistic mod!  My goal was to keep the general style and gameplay of vanilla Minecraft the best I could, but with outer space.
 
 ### Dependencies
@@ -23,25 +22,29 @@ It is recommended to play with [JEI (Just Enough Items)](https://www.curseforge.
 
 The workbench is a new crafting block that’s a little like a combination of a furnace and a crafting table.
 
-<img width="400" alt="Screenshot 2023-12-16 at 10 51 13 AM" src="https://github.com/shazean/CelestialExploration/assets/34924976/a6648b9d-f744-44f6-be34-d6b9b5e94760">
+<img width="400" alt="Workbench GUI" src="https://github.com/shazean/CelestialExploration/assets/34924976/a6648b9d-f744-44f6-be34-d6b9b5e94760">
 
 First step is to add fluid to the workbench.  For metals, you can add metal ingots or blocks to the upper left slot and smelt them down, like you would in a furnace.  To get water or lava in the fuel slot, simply add the appropriate bucket.  A fuel source (coal, etc.) is not needed for transferring via buckets.
 
 Next, you can craft whatever the desired item is by putting the remaining elements in the crafting grid, like you would a crafting table.  After this, it works pretty much exactly like a crafting table, but will also use up the appropriate amount of fluid in the tank.
 
-> The tank holds 8 buckets worth of fluid.
+> The tank holds 8 buckets (8,000mb) worth of fluid.  1 block of iron = 1 bucket of molten iron
 
 > JEI contains all of the recipes.
 
 # How to use the oxygen compressor and fuel the shuttle
 
+<img width="400" alt="Oxygen compressor GUI" src="https://github.com/shazean/CelestialExploration/assets/34924976/7b2f5bc6-83a0-48b4-8dc7-90aa797ec5a7">
+
 The oxygen compressor is pretty straightforward.  There is a fuel slot, like a furnace, that accepts burnable items, like coal, and etc.  Unlike a furnace, there is not a regular input slot.  The four slots to the right accept liquid oxygen tanks.  As long as there is burnable fuel in the fuel slot, the tanks will start to fill with liquid oxygen.  All four slots can be full at once, but they will fill up one at a time, starting in a left-to-right top-down direction.
 
 # How to fly/use the shuttle
 
+<img width="400" alt="Shuttle GUI" src="https://github.com/shazean/CelestialExploration/assets/34924976/5390c970-3077-455f-8dc1-44665f2baf5e">
+
 First step, fuel!  Once you’ve filled a liquid oxygen tank with fuel, it’s time to add it to the shuttle.  Crouch-click on the center of the shuttle to open its GUI.  You can add up to four fuel tanks.  This is also how you can access shuttle inventory for a little extra storage space!
 
-The shuttle flies a little like creative mode and a little like a boat, with the default WASD keys used for direction and turning.  Space key makes you go up, and the crouch key (default left shift) allow you to descend.  These can all be changed in the player keybinding settings.  Dismounting works with the same key for descent, but you will only dismount from the shuttle if it's on the ground.
+The shuttle flies a little like creative mode and a little like a boat, with the default WASD keys used for direction and turning.  The space key makes you go up, and the crouch key (default left shift) allows you to descend.  These can all be changed in the player keybinding settings.  Dismounting works with the same key for descent, but you will only dismount from the shuttle if it's on the ground.
 
 After the shuttle has been fueled, right click on the center of the shuttle to mount it.
 
@@ -51,11 +54,11 @@ After the shuttle has been fueled, right click on the center of the shuttle to m
 
 Fly up in the shuttle!  10 blocks above block build height should do it!
 
-You will spawn _above_ the planet in space.
+> Note: you will spawn _above_ the planet in space.
 
 # How to get to the other planets
 
-Find them in space!  If you approach a planet while in the shuttle, you will teleport to block height inside the appropriate dimension.
+Find them in space!  If you approach a planet while in the shuttle, you will teleport to max block build height inside the appropriate dimension.
 
 The planets are laid out in a fibonacci spiral around the sun, with the sun at a rough coordinates of 0,0.
 
@@ -72,11 +75,17 @@ Yes!  There are four space suits.  As of now, you can wear whatever armor you wa
 There are four types of space suits.
 
 ## Basic space suit
+
+<img width="500" alt="Basic space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/ac1d5df5-fc9a-4738-b6ac-f87a20f19694">
+
 This is the basic space suit.  It doesn’t have any special features, other than being a space suit, and is fairly equivalent to iron armor.
 
 > Recipe is available in JEI.
 
 ## Thermal space suit
+
+<img width="500" alt="Thermal space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/08a3d7e5-320d-4858-91de-f348cdec8cf1">
+
 This is the space suit for the low mass, thin atmosphere planets!  Wearing the thermal space suit boots will turn off the low gravity effects on the low mass planets like the moon and Mars.  The boots also can be used to walk on powdered snow.
 
 Wearing the complete thermal space suit will also give a small speed effect.
@@ -87,6 +96,8 @@ Although not currently implemented, in the future, this suit will be useful agai
 
 ## Heavy duty space suit
 
+<img width="500" alt="Heavy duty space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/e0532e74-f193-4dec-89a1-8bb199a59bbe">
+
 This is the space suit for high-mass, thick atmosphere planets!  The only such planet currently implemented is Venus.  This space suit is fire resistant and useful for surviving hot, fiery places.  The gold implemented in the chestpiece counts as gold armor to make you neutral with piglins.
 
 Wearing the complete suit gives the player a small jump boost.
@@ -94,6 +105,9 @@ Wearing the complete suit gives the player a small jump boost.
 > Recipe is available in JEI.
 
 ## Advanced space suit
+
+<img width="500" alt="Advanced space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/0a242904-ca4c-4f64-aa97-49b93f20380b">
+
 This is a nice middle ground space suit!  It does not have the fancy effects or niche uses of the thermal or heavy duty space suits, but it is a little more durable and can be considered a little more of a catch-all space suit. 
 
 > Recipe is available in JEI.
@@ -102,5 +116,6 @@ This is a nice middle ground space suit!  It does not have the fancy effects or 
 
 * More planets!  Mercury will come next, and after that I’ll work on the planets in order from closest to furthest.  It is currently the plan to give unique dimensions to some of the larger of Jupiter’s and Saturn’s moons, but we’ll see.
 * New shuttle models!
-* More crater sizes!
+* More crater & meteor sizes
 * Villages!
+* More achievements
