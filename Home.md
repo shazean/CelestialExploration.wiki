@@ -13,7 +13,7 @@ It is recommended to play with [JEI (Just Enough Items)](https://www.curseforge.
 * 4 new dimensions, including space, the moon, Mars, and Venus!
 * New building blocks, bricks, lanterns and more from each dimension!
 * Craters and meteors!
-* Flyable space shuttle
+* Flyable space spaceship
 * New space mobs!
 * Workbench block
 * Ceramic and painted ceramic blocks!
@@ -32,33 +32,33 @@ Next, you can craft whatever the desired item is by putting the remaining elemen
 
 > JEI contains all of the recipes.
 
-# How to use the oxygen compressor and fuel the shuttle
+# How to use the oxygen compressor and fuel the spaceship
 
 <img width="400" alt="Oxygen compressor GUI" src="https://github.com/shazean/CelestialExploration/assets/34924976/7b2f5bc6-83a0-48b4-8dc7-90aa797ec5a7">
 
 The oxygen compressor is pretty straightforward.  There is a fuel slot, like a furnace, that accepts burnable items, like coal, and etc.  Unlike a furnace, there is not a regular input slot.  The four slots to the right accept liquid oxygen tanks.  As long as there is burnable fuel in the fuel slot, the tanks will start to fill with liquid oxygen.  All four slots can be full at once, but they will fill up one at a time, starting in a left-to-right top-down direction.
 
-# How to fly/use the shuttle
+# How to fly/use the spaceship
 
-<img width="400" alt="Shuttle GUI" src="https://github.com/shazean/CelestialExploration/assets/34924976/5390c970-3077-455f-8dc1-44665f2baf5e">
+<img width="400" alt="Spaceship GUI" src="https://github.com/shazean/CelestialExploration/assets/34924976/5390c970-3077-455f-8dc1-44665f2baf5e">
 
-First step, fuel!  Once you’ve filled a liquid oxygen tank with fuel, it’s time to add it to the shuttle.  Crouch-click on the center of the shuttle to open its GUI.  You can add up to four fuel tanks.  This is also how you can access shuttle inventory for a little extra storage space!
+First step, fuel!  Once you’ve filled a liquid oxygen tank with fuel, it’s time to add it to the spaceship.  Crouch-click on the center of the spaceship to open its GUI.  You can add up to four fuel tanks.  This is also how you can access spaceship inventory for a little extra storage space!
 
-The shuttle flies a little like creative mode and a little like a boat, with the default WASD keys used for direction and turning.  The space key makes you go up, and the crouch key (default left shift) allows you to descend.  These can all be changed in the player keybinding settings.  Dismounting works with the same key for descent, but you will only dismount from the shuttle if it's on the ground.
+The spaceship flies a little like creative mode and a little like a boat, with the default WASD keys used for direction and turning.  The space key makes you go up, and the crouch key (default left shift) allows you to descend.  These can all be changed in the player keybinding settings.  Dismounting works with the same key for descent, but you will only dismount from the spaceship if it's on the ground.
 
-After the shuttle has been fueled, right click on the center of the shuttle to mount it.
+After the spaceship has been fueled, right click on the center of the spaceship to mount it.
 
-> Note: fuel is not technically required to fly the shuttle, but without fuel, the shuttle will move at a very slow speed, except for descent, which will always be at normal speed.  (This way if you ever lose fuel in midair, you’re not… totally stranded.)
+> Note: fuel is not technically required to fly the spaceship, but without fuel, the spaceship will move at a very slow speed, except for descent, which will always be at normal speed.  (This way if you ever lose fuel in midair, you’re not… totally stranded.)
 
 # How to get to space
 
-Fly up in the shuttle!  10 blocks above block build height should do it!
+Fly up in the spaceship!  10 blocks above block build height should do it!
 
 > Note: you will spawn _above_ the planet in space.
 
 # How to get to the other planets
 
-Find them in space!  If you approach a planet while in the shuttle, you will teleport to max block build height inside the appropriate dimension.
+Find them in space!  If you approach a planet while in the spaceship, you will teleport to max block build height inside the appropriate dimension.
 
 The planets are laid out in a fibonacci spiral around the sun, with the sun at a rough coordinates of 0,0.
 
@@ -66,7 +66,7 @@ The planets are laid out in a fibonacci spiral around the sun, with the sun at a
 
 ### Are there portals to the other dimensions?
 
-Yes!  You can use the stone bricks from each dimension to craft a portal.  This does mean you have to travel via shuttle to each planet first.
+Yes!  You can use the stone bricks from each dimension to craft a portal.  This does mean you have to travel via spaceship to each planet first.
 
 
 # Space suits?
@@ -115,7 +115,6 @@ This is a nice middle ground space suit!  It does not have the fancy effects or 
 # Future features
 
 * More planets!  Mercury will come next, and after that I’ll work on the planets in order from closest to furthest.  It is currently the plan to give unique dimensions to some of the larger of Jupiter’s and Saturn’s moons, but we’ll see.
-* New shuttle models!
-* More crater & meteor sizes
 * Villages!
+* Patchouli integration
 * More achievements
