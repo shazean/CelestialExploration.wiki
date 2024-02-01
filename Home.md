@@ -115,6 +115,6 @@ This is a nice middle ground space suit!  It does not have the fancy effects or 
 # Future features
 
 * More planets!  Mercury will come next, and after that I’ll work on the planets in order from closest to furthest.  It is currently the plan to give unique dimensions to some of the larger of Jupiter’s and Saturn’s moons, but we’ll see.
-* Villages!
-* Patchouli integration
+* Villages, dungeons, and places to explore
+* More mobs in outer space
 * More achievements
