@@ -5,18 +5,20 @@ Welcome to the CelestialExploration wiki!
 This is not meant to be a hyper-realistic mod!  My goal was to keep the general style and gameplay of vanilla Minecraft the best I could, but with outer space.
 
 ### Dependencies
-* Geckolib 3
+* Geckolib 3 (version 0.6.0 and older)
+* AzureLib (version 0.7.0 and newer)
 
 It is recommended to play with [JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei) and some kind of mini-map mod!
 
 # Features
-* 4 new dimensions, including space, the moon, Mars, and Venus!
-* New building blocks, bricks, lanterns and more from each dimension!
-* Craters and meteors!
-* Flyable space spaceship
-* New space mobs!
+* 5 new dimensions, including space, the moon, Mars, Venus, and Mercury
+* New building blocks, bricks, lanterns and more from each dimension
+* Craters and meteors
+* Flyable spaceship
+* Spacesuits
+* New space mobs
 * Workbench block
-* Ceramic and painted ceramic blocks!
+* Ceramic and painted ceramic blocks
 
 # How to use the workbench
 
@@ -66,7 +68,10 @@ The planets are laid out in a fibonacci spiral around the sun, with the sun at a
 
 ### Are there portals to the other dimensions?
 
-Yes!  You can use the stone bricks from each dimension to craft a portal.  This does mean you have to travel via spaceship to each planet first.
+<img width="500" alt="" src="https://github.com/user-attachments/assets/a5d91de5-b9bc-45b7-a382-e7e5493f41e1">
+
+
+Yes!  You can use the stone bricks from each dimension to craft a portal. The portals can be lit with flint and steel, and work much like the Nether portal.  This does mean you have to travel via spaceship to each planet first.
 
 
 # Space suits?
@@ -76,7 +81,7 @@ There are four types of space suits.
 
 ## Basic space suit
 
-<img width="500" alt="Basic space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/ac1d5df5-fc9a-4738-b6ac-f87a20f19694">
+<img width="500" alt="Basic space suit" src="https://github.com/user-attachments/assets/6ca324fb-ab35-48e4-8ff3-251f4e1d0dc3">
 
 This is the basic space suit.  It doesn’t have any special features, other than being a space suit, and is fairly equivalent to iron armor.
 
@@ -84,7 +89,7 @@ This is the basic space suit.  It doesn’t have any special features, other tha
 
 ## Thermal space suit
 
-<img width="500" alt="Thermal space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/08a3d7e5-320d-4858-91de-f348cdec8cf1">
+<img width="500" alt="Thermal space suit" src="https://github.com/user-attachments/assets/0f238d43-540c-4a45-8582-0d79d913bde5">
 
 This is the space suit for the low mass, thin atmosphere planets!  Wearing the thermal space suit boots will turn off the low gravity effects on the low mass planets like the moon and Mars.  The boots also can be used to walk on powdered snow.
 
@@ -96,7 +101,7 @@ Although not currently implemented, in the future, this suit will be useful agai
 
 ## Heavy duty space suit
 
-<img width="500" alt="Heavy duty space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/e0532e74-f193-4dec-89a1-8bb199a59bbe">
+<img width="500" alt="Heavy duty space suit" src="https://github.com/user-attachments/assets/4b30c59a-bf73-4bc9-b7f2-2095a2f78403">
 
 This is the space suit for high-mass, thick atmosphere planets!  The only such planet currently implemented is Venus.  This space suit is fire resistant and useful for surviving hot, fiery places.  The gold implemented in the chestpiece counts as gold armor to make you neutral with piglins.
 
@@ -106,7 +111,7 @@ Wearing the complete suit gives the player a small jump boost.
 
 ## Advanced space suit
 
-<img width="500" alt="Advanced space suit" src="https://github.com/shazean/CelestialExploration/assets/34924976/0a242904-ca4c-4f64-aa97-49b93f20380b">
+<img width="500" alt="Advanced space suit" src="https://github.com/user-attachments/assets/6a321c4e-ba8a-451a-a355-f1d135725b0b">
 
 This is a nice middle ground space suit!  It does not have the fancy effects or niche uses of the thermal or heavy duty space suits, but it is a little more durable and can be considered a little more of a catch-all space suit. 
 
@@ -114,7 +119,7 @@ This is a nice middle ground space suit!  It does not have the fancy effects or 
 
 # Future features
 
-* More planets!  Mercury will come next, and after that I’ll work on the planets in order from closest to furthest.  It is currently the plan to give unique dimensions to some of the larger of Jupiter’s and Saturn’s moons, but we’ll see.
+* More planets!  I'm working on the planets from closest to furthest, so Jupiter will come next. It is currently the plan to give unique dimensions to some of the larger of Jupiter’s and Saturn’s moons as well.
 * Villages, dungeons, and places to explore
 * More mobs in outer space
 * More achievements
