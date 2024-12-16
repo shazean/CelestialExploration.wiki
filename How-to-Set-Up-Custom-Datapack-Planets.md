@@ -35,7 +35,9 @@ For reference (and to avoid using the same numbers), the default planets are add
 	Mercury: 1, 1
 	Venus: 0, 2
 	Earth: -2, 0
-	Mars: 1, -3 Jupiter: 6, 2 Saturn: -2, 10
+	Mars: 1, -3
+	Jupiter: 6, 2
+	Saturn: -2, 10
 	Uranus: -15, -3
 	Neptune: 6, -24
 
