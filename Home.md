@@ -119,7 +119,19 @@ This is a nice middle ground space suit!  It does not have the fancy effects or 
 
 # Future features
 
-* More planets!  I'm working on the planets from closest to furthest, so Jupiter will come next. It is currently the plan to give unique dimensions to some of the larger of Jupiter’s and Saturn’s moons as well.
-* Villages, dungeons, and places to explore
-* More mobs in outer space
+**Sooner rather than later**
+* More structures, namely dungeons for Venus, Jupiter, and maybe Io
+* A “taxi” system for easy transport of villagers to planetary or lunar colonies
+* Jupiter storms
+* Custom sky options for custom planets added via datapacks
+* More mobs and creatures
+* Customization for spacesuits! Stay tuned!
 * More achievements
+
+**Later rather than sooner**
+* Saturn, and several of its moons. Right now the plan is to include Titan, Iapetus, Rhea, Enceladus, and Dione.
+* Uranus, and its moons Titania and Oberon
+* Neptune
+
+**Later still**
+* The dwarf planets _(sorry, Pluto is a dwarf planet)_
