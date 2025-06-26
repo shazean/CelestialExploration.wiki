@@ -96,7 +96,78 @@ You do not have to use a preset or the premade noise settings, and if you want t
 
 ## Dimension type:
 
-_[Coming soon: custom sky effects]_
+_(For versions 0.16.1 and later only)_
+
+There’s two steps to creating custom sky effects for your dungeon.  This is entirely optional! If you skip this step, your sky will default to the Overworld sky.
+
+First, create a new file under:
+
+`data/YOURDATAPACKNAME/celestialexploration/dimension_effects`
+
+The basic layout of this file is
+
+	{
+		"effects": "YOURDATAPACKNAME:EFFECTS_NAME",
+		"sky": {
+			"stars": "YOURVALUEHERE",
+			"milkyway": "YOURVALUEHERE",
+			"sun": {
+				"texture": "MODID:SUN_TEXTURE",
+				"size": YOURVALUEHERE
+			},
+			"ring_color": "YOURVALUEHERE",
+			"moon_1": {
+				"texture": "MODID:MOON_TEXTURE",
+				"size": YOURVALUEHERE
+			}
+		},
+		"weather": "YOURVALUEHERE",
+		"cloud_level": YOURVALUEHERE
+		"has_sunrise": false
+		"has_ground": true,
+		"force_bright_lightmap": false,
+		"constantAmbientLight": false,
+		"has_sunrise": false
+	} 
+
+Most of these values are optional, except the `“effects”` line.  If you don’t include this, your effects won’t work!
+
+For stars and milkyway, your options are `“always”`, `“night”`, or `“none”`.  The default is `“none”`.  This should be self-explanatory.
+
+For the sun, you have multiple options.  If you leave this blank or don’t include it, there will be no sun in the sky.  You can pass in any texture you like, including one you provide through your datapack, or other mods.  Some of the built-in options are `“minecraft:sun”`, `“celestialexploration:sun”`, and `“celestialexploration:sun_close_up”`.  Next, set the size.  The default size is `30.0`.
+
+To include a binary star in the sky next to this first sun, you can include `“binary_star_texture”` and `“binary_star_size”`.  These work the same as above.
+
+Next up, to include planetary rings in the sky, set a color.  This is looking for a hexcode in the format of `0xFFFFFF`.  If you do not want rings, do not include this line.
+
+Next, you can include up to 4 moons, using the values `"moon_1"`, `"moon_2"`, `"moon_3"`, and `"moon_4"`.  This works the same as the sun, where you can pass in any texture, and set the size.  Default size is `18.0F`.
+
+There are a number of built-in textures you can use, such as
+
+	minecraft:moon_phases
+	celestialexploration:callisto_phases
+	celestialexploration:earth_phases
+	celestialexploration:europa_phases
+	celestialexploration:ganymede_phases
+	celestialexploration:io_phases
+
+`“weather”` can be set to `“rain_snow”`, `“dust_storms”`, or `“none”`.  The default is `“none”`.  `“rain_snow”` sets the weather to behave like the overworld—rain, snow, or no precipitation, as set according to the individual biome.  `“none”` will set the weather to have no precipitation at all, no matter what the biome is set to.  `“dust_storms”` sets dust storms to occur instead of rain or snow, regardless of a biome’s settings.
+
+(Note: if a biome is set to be cold enough, even if the precipitation is set to none, snow will still spawn on the blocks.  To avoid this, be sure to add any custom biomes to the `celestialexploration:no_snow` biome tag.)
+
+(Note 2: to add meteor showers to a biome, add the biome to the `celestialexploration:meteor_showers` biome tag.)
+
+To set cloud level, add a number to `“cloud_level”`.  This can be 0 or negative numbers, but make sure you stay within the min and max Y levels set for your dimension!  To have no clouds at all, skip this line in your json, and it will default to no clouds.
+
+Set `"has_sunrise"` to `"true"` for the sunrise to calculate the oranges and purples transition such as the Overworld has.  Set it to false for there to be no sunrise colors and the daytime sky color to fade directly into black.  Note that daytime sky colors are set per biome!
+
+`“has_ground”`, `“force_bright_lightmap”`, and `“constantAmbientLight”` are more advanced things out of scope of this tutorial.
+
+Lastly, for this to work, inside of your dimension_type json file, add the line
+
+`"effects": "YOURDATAPACKNAME:EFFECTS_NAME"`
+
+Make sure the effects name is identical to what you created in the previous json file!
 
 # Creating a planet structure in space to teleport to a planet
 
