@@ -5,8 +5,10 @@ Welcome to the CelestialExploration wiki!
 This is not meant to be a hyper-realistic mod!  My goal was to keep the general style and gameplay of vanilla Minecraft the best I could, but with outer space.
 
 ### Dependencies
-* Geckolib 3 (version 0.6.0 and older)
-* AzureLib (version 0.7.0 and newer)
+* Celestial Lib
+* AzureLib 3
+
+(For beta versions 0.16.0 and older, CelestialLib is not necessary. For beta versions 0.6.0 and older, use Geckolib 3 instead of Azurelib)
 
 It is recommended to play with [JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei) and some kind of mini-map mod!
 
