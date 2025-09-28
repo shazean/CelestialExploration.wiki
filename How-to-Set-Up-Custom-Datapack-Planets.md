@@ -6,7 +6,7 @@ This is the easiest step, requiring only a single json file.
 
 Your folder structure should look something like:
 
-`data/YOURDATAPACKNAME/celestialexploration/dimensions`
+`data/YOURDATAPACKNAME/celestial/space_travel`
 
 Inside of that dimensions folder, create a new json file.  This should be the name of your dimension.
 
@@ -65,10 +65,10 @@ For the dimension file, there are a few useful resources built into the mod, and
 
 	"minecraft:overworld"
 	"minecraft:nether"
-	"celestialexploration:desert_planet"
-	"celestialexploration:icy_planet"
-	"celestialexploration:forest_planet"
-	"celestialexploration:ocean_planet"
+	"celestiallib:desert_planet"
+	"celestiallib:icy_planet"
+	"celestiallib:forest_planet"
+	"celestiallib:ocean_planet"
 
 These should be fairly self-explanatory.  The two vanilla ones will create biomes exactly the way the overworld and nether are, respectively.  The next few refer to some presets created specifically for datapacks to create different biome layouts using a combination of vanilla and some custom biomes.
 
@@ -102,7 +102,7 @@ There’s two steps to creating custom sky effects for your dungeon.  This is en
 
 First, create a new file under:
 
-`data/YOURDATAPACKNAME/celestialexploration/dimension_effects`
+`data/YOURDATAPACKNAME/celestial/dimension_effects`
 
 The basic layout of this file is
 
@@ -134,7 +134,7 @@ Most of these values are optional, except the `“effects”` line.  If you don�
 
 For stars and milkyway, your options are `“always”`, `“night”`, or `“none”`.  The default is `“none”`.  This should be self-explanatory.
 
-For the sun, you have multiple options.  If you leave this blank or don’t include it, there will be no sun in the sky.  You can pass in any texture you like, including one you provide through your datapack, or other mods.  Some of the built-in options are `“minecraft:sun”`, `“celestialexploration:sun”`, and `“celestialexploration:sun_close_up”`.  Next, set the size.  The default size is `30.0`.
+For the sun, you have multiple options.  If you leave this blank or don’t include it, there will be no sun in the sky.  You can pass in any texture you like, including one you provide through your datapack, or other mods.  Some of the built-in options are `“minecraft:sun”`, `“celestiallib:sun”`, and `“celestialexploration:sun_close_up”`.  Next, set the size.  The default size is `30.0`.
 
 To include a binary star in the sky next to this first sun, you can include `“binary_star_texture”` and `“binary_star_size”`.  These work the same as above.
 
@@ -153,17 +153,17 @@ There are a number of built-in textures you can use, such as
 
 `“weather”` can be set to `“rain_snow”`, `“dust_storms”`, or `“none”`.  The default is `“none”`.  `“rain_snow”` sets the weather to behave like the overworld—rain, snow, or no precipitation, as set according to the individual biome.  `“none”` will set the weather to have no precipitation at all, no matter what the biome is set to.  `“dust_storms”` sets dust storms to occur instead of rain or snow, regardless of a biome’s settings.
 
-(Note: if a biome is set to be cold enough, even if the precipitation is set to none, snow will still spawn on the blocks.  To avoid this, be sure to add any custom biomes to the `celestialexploration:no_snow` biome tag.)
+(Note: if a biome is set to be cold enough, even if the precipitation is set to none, snow will still spawn on the blocks.  To avoid this, be sure to add any custom biomes to the `celestiallib:no_snow` biome tag.)
 
 (Note 2: to add meteor showers to a biome, add the biome to the `celestialexploration:meteor_showers` biome tag.)
 
-To set cloud level, add a number to `“cloud_level”`.  This can be 0 or negative numbers, but make sure you stay within the min and max Y levels set for your dimension!  To have no clouds at all, skip this line in your json, and it will default to no clouds.
+To set cloud level, add a number to `“cloud_level”`.  This can be 0 or negative numbers, but make sure you stay within the min and max Y levels set for your dimension!  To have no clouds at all, skip this line in your json.
 
 Set `"has_sunrise"` to `"true"` for the sunrise to calculate the oranges and purples transition such as the Overworld has.  Set it to false for there to be no sunrise colors and the daytime sky color to fade directly into black.  Note that daytime sky colors are set per biome!
 
 `“has_ground”`, `“force_bright_lightmap”`, and `“constantAmbientLight”` are more advanced things out of scope of this tutorial.
 
-Lastly, for this to work, inside of your dimension_type json file, add the line
+Lastly, for this to work, inside of your `dimension_type` json file, add the line
 
 `"effects": "YOURDATAPACKNAME:EFFECTS_NAME"`
 
@@ -182,14 +182,14 @@ First, create a json file under:
 Name this after your planet.  This json file should look like
 
 	{
-		"type": "celestialexploration:planet",
+		"type": "celestiallib:planet",
 		"config": {
 			"start_pool": "YOURDATAPACKNAME:YOURPLANETSTARTPOOL",
 			"size": 2,
 			“x": YOURVALUEHERE,
 			"z": YOURVALUEHERE
 			},
-		"biomes": "#celestialexploration:has_structure/space_structures",
+		"biomes": "#celestialexploration:has_structure/milky_way_structures",
 		"adapt_noise": false,
 		"spawn_overrides": {}
 	}
@@ -229,11 +229,11 @@ This is the start pool mentioned above, and should be the name defined there.  T
 
 There are a number of planet structures that you can use here.  These include:
 
-	"celestialexploration:large_planet"
-	"celestialexploration:medium_planet"
-	"celestialexploration:small_planet"
-	"celestialexploration:tiny_planet"
-	"celestialexploration:ringed_planet"
+	"celestiallib:large_planet"
+	"celestiallib:medium_planet"
+	"celestiallib:small_planet"
+	"celestiallib:tiny_planet"
+	"celestiallib:ringed_planet"
  
 (Note: technically, you can reference any existing structure nbt file, if you wanted to reference something from another loaded mod or a file you created yourself.)
 
@@ -317,12 +317,11 @@ And finally, we’ll create the file linking your dimension with this structure.
 
 This final file should go under:
 
-`data/YOURDATPACK/celestialexploration/planets`
+`data/YOURDATPACK/celestial/structures/planet`
 
 Your file should look something like:
 
 	{
-		"target_dimension": "MODID:YOURDIMENSIONHERE",
 		"spawn_chunk_coordinates": {
 			"x": YOURVALUEHERE,
 			"z": YOURVALUEHERE
