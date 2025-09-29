@@ -25,9 +25,10 @@ Add lines to your json like so
 	"space_chunk_coordinates": {
 		"x": YOURVALUEHERE,
 		"z": YOURVALUEHERE
-	}
+	},
+	"galaxy": "celestialexploration:milky_way"
 
-These should be whole numbers.  Negative values are allowed.
+`x` and `z` should be whole numbers.  Negative values are allowed.
 
 For reference (and to avoid using the same numbers), the default planets are added at these values:
 
@@ -122,12 +123,11 @@ The basic layout of this file is
 			}
 		},
 		"weather": "YOURVALUEHERE",
-		"cloud_level": YOURVALUEHERE
-		"has_sunrise": false
+		"cloud_level": YOURVALUEHERE,
+		"has_sunrise": false,
 		"has_ground": true,
 		"force_bright_lightmap": false,
-		"constantAmbientLight": false,
-		"has_sunrise": false
+		"constantAmbientLight": false
 	} 
 
 Most of these values are optional, except the `“effects”` line.  If you don’t include this, your effects won’t work!
@@ -186,15 +186,16 @@ Name this after your planet.  This json file should look like
 		"config": {
 			"start_pool": "YOURDATAPACKNAME:YOURPLANETSTARTPOOL",
 			"size": 2,
-			“x": YOURVALUEHERE,
-			"z": YOURVALUEHERE
+			"x": YOURVALUEHERE,
+			"z": YOURVALUEHERE,
+			"galaxy": "celestialexploration:milky_way"
 			},
 		"biomes": "#celestialexploration:has_structure/milky_way_structures",
 		"adapt_noise": false,
 		"spawn_overrides": {}
 	}
 
-It is very important that you do not modify the type and biomes sections!
+It is very important that you do not modify the type, galaxy, and biomes sections!
 
 Be sure to set the start_pool (this is a file we will create momentarily), and set the x and z values.  These should be the same values as what you set at the very beginning of this tutorial.  This determines exactly where in space your planet will generate.  Again, these are values to be multiplied by the space ratio (see config) to determine the chunk position of the planet.
 
