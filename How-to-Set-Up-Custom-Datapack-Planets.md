@@ -84,10 +84,10 @@ Additionally, if using one of the premade presets above, there are some compleme
 
 	"minecraft:overworld"
 	"minecraft:nether"
-	"celestialexploration:desert"
-	"celestialexploration:icy"
-	"celestialexploration:forest"
-	"celestialexploration:ocean"
+	"celestiallib:desert"
+	"celestiallib:icy"
+	"celestiallib:forest"
+	"celestiallib:ocean"
 
 To use one of these, the following line should be in your json file:
 
